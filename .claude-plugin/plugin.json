@@ -1,0 +1,11 @@
+{
+  "name": "dsp-sf-agentforce",
+  "version": "1.0.0",
+  "description": "DSP Agentforce — orchestrates the full agent creation lifecycle end-to-end",
+  "skills": [
+    {
+      "name": "dsp-sf-agentforce",
+      "path": "skills/dsp-sf-agentforce/SKILL.md"
+    }
+  ]
+}
